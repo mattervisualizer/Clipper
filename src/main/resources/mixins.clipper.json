@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "ru.matter.visualizer.clipper.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "mixins.clipper.refmap.json",
+  "client": [
+    "MixinGuiButton",
+    "MixinFontRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

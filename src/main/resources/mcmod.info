@@ -1,0 +1,9 @@
+[{
+  "modid": "clipper",
+  "name": "Clipper",
+  "description": "Clips overflowing button text with scrolling animation",
+  "version": "1.0",
+  "mcversion": "1.12.2",
+  "logoFile": "pack.png",
+  "authorList": ["mattervisualizer"]
+}]
